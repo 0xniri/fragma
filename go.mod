@@ -1,4 +1,4 @@
-module github.com/vam0laa/fragma
+module github.com/0xniri/fragma
 
 go 1.22
 

@@ -1,14 +1,14 @@
 #!/bin/sh
 # fragma installer: downloads the latest release, verifies its checksum,
 # installs it and starts it. Read it before you run it:
-#   curl -fsSL https://raw.githubusercontent.com/vam0laa/fragma/main/install.sh | sudo sh
+#   curl -fsSL https://raw.githubusercontent.com/0xniri/fragma/main/install.sh | sudo sh
 # Run without sudo, it downloads and checks as you and asks for root only to install.
 #   FRAGMA_VERSION=v0.5.0         install that version instead of the latest
 #   FRAGMA_REQUIRE_PROVENANCE=1   install only if GitHub confirms who built the file
 # Language: English, or Turkish when your locale is Turkish (force with FRAGMA_LANG=tr|en).
 set -eu
 
-REPO=vam0laa/fragma
+REPO=0xniri/fragma
 
 # language: FRAGMA_LANG, then LC_ALL, LC_MESSAGES, LANG (same order as the program)
 loc="${FRAGMA_LANG:-}"

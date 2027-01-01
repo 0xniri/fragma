@@ -21,7 +21,7 @@ alternative, written in Go. **Linux** (system-wide) and **Windows** (experimenta
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/vam0laa/fragma/main/install.sh | sudo sh
+curl -fsSL https://raw.githubusercontent.com/0xniri/fragma/main/install.sh | sudo sh
 ```
 
 This is for Linux; for Windows see [below](#windows-experimental). The command downloads the latest
@@ -88,7 +88,7 @@ parçaları birleştirir, engel kutusu adı göremez.
 **Kurulum (Linux)**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/vam0laa/fragma/main/install.sh | sudo sh
+curl -fsSL https://raw.githubusercontent.com/0xniri/fragma/main/install.sh | sudo sh
 ```
 
 | Komut | Ne yapar |
