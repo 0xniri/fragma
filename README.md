@@ -3,8 +3,8 @@
 **Open the sites your ISP blocks (Discord, Roblox, ...) with one command, and leave everything
 else exactly as it is.**
 
-[![test](https://github.com/vam0laa/fragma/actions/workflows/test.yml/badge.svg)](https://github.com/vam0laa/fragma/actions/workflows/test.yml)
-[![release](https://img.shields.io/github/v/release/vam0laa/fragma)](https://github.com/vam0laa/fragma/releases/latest)
+[![test](https://github.com/0xniri/fragma/actions/workflows/test.yml/badge.svg)](https://github.com/0xniri/fragma/actions/workflows/test.yml)
+[![release](https://img.shields.io/github/v/release/0xniri/fragma)](https://github.com/0xniri/fragma/releases/latest)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 No VPN, no account, no telemetry. A [zapret](https://github.com/bol-van/zapret) / GoodbyeDPI
@@ -104,7 +104,7 @@ gelir. Sağlama toplamı her zaman denetlenir; dosyayı projenin ürettiğinin d
 CLI (`gh`) kurulu ve giriş yapılmış olmalıdır, yoksa betik "kaynak DOĞRULANMADI" diye bildirir.
 
 **Sorun bildirme:** `fragma report` hiçbir şey göndermez. Raporu oku, istersen
-[buraya yapıştır](https://github.com/vam0laa/fragma/issues/new?template=report.yml). Raporda IP
+[buraya yapıştır](https://github.com/0xniri/fragma/issues/new?template=report.yml). Raporda IP
 adresi, kullanıcı adı, dosya yolu veya site listen yer almaz.
 
 **Gizlilik:** Telemetri yok. Sistem geneli mod DNS'ine dokunmaz; `fragma proxy`, `probe`,
@@ -209,8 +209,8 @@ If you would rather not pipe a script into a root shell, read
 [`install.sh`](install.sh) first, or do it by hand:
 
 ```bash
-curl -LO https://github.com/vam0laa/fragma/releases/latest/download/fragma-linux-amd64.tar.gz
-curl -LO https://github.com/vam0laa/fragma/releases/latest/download/SHA256SUMS
+curl -LO https://github.com/0xniri/fragma/releases/latest/download/fragma-linux-amd64.tar.gz
+curl -LO https://github.com/0xniri/fragma/releases/latest/download/SHA256SUMS
 sha256sum --ignore-missing -c SHA256SUMS
 gh attestation verify fragma-linux-amd64.tar.gz --repo vam0laa/fragma \
   --signer-workflow vam0laa/fragma/.github/workflows/release.yml   # releases from 0.5.0 on
@@ -226,7 +226,7 @@ the administrator prompt and antivirus programs are not covered by CI. On one Wi
 with SNI blocking and DNS blocking, Discord and Roblox failed directly and answered 5 of 5 requests
 with `--dns` (version 0.4.0). Please [tell us how it goes](#something-not-working-or-working).
 
-1. Download `fragma-windows-amd64.zip` from the [latest release](https://github.com/vam0laa/fragma/releases/latest),
+1. Download `fragma-windows-amd64.zip` from the [latest release](https://github.com/0xniri/fragma/releases/latest),
    compare it with `SHA256SUMS` (`certutil -hashfile fragma-windows-amd64.zip SHA256`) and unzip it.
    The program is not code-signed, so Windows SmartScreen or your antivirus may warn; you can also
    build it yourself with `go build`.
@@ -283,7 +283,7 @@ fragma report --no-net               # without testing any site
 ```
 
 read it, and if you are happy to share it, paste it into a
-[report issue](https://github.com/vam0laa/fragma/issues/new?template=report.yml). "It works", with
+[report issue](https://github.com/0xniri/fragma/issues/new?template=report.yml). "It works", with
 the name of your provider, helps as much as a problem does.
 
 - **In it:** the version (also of the installed program), the system, whether fragma runs and starts

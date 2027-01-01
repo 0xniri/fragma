@@ -29,7 +29,7 @@ import (
 
 const (
 	reportSchema = 1
-	reportURL    = "https://github.com/vam0laa/fragma/issues/new?template=report.yml"
+	reportURL    = "https://github.com/0xniri/fragma/issues/new?template=report.yml"
 )
 
 // The sites tested are fixed and public; the user's own lists never go into a
