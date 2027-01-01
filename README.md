@@ -212,7 +212,7 @@ If you would rather not pipe a script into a root shell, read
 curl -LO https://github.com/0xniri/fragma/releases/latest/download/fragma-linux-amd64.tar.gz
 curl -LO https://github.com/0xniri/fragma/releases/latest/download/SHA256SUMS
 sha256sum --ignore-missing -c SHA256SUMS
-gh attestation verify fragma-linux-amd64.tar.gz --repo vam0laa/fragma \
+gh attestation verify fragma-linux-amd64.tar.gz --repo 0xniri/fragma \
   --signer-workflow vam0laa/fragma/.github/workflows/release.yml   # releases from 0.5.0 on
 tar xzf fragma-linux-amd64.tar.gz && sudo ./fragma install
 ```

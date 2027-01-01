@@ -20,7 +20,7 @@ who made the file. Provenance does: it states that this repository's release wor
 With the [GitHub CLI](https://cli.github.com):
 
 ```bash
-gh attestation verify fragma-linux-amd64.tar.gz --repo vam0laa/fragma \
+gh attestation verify fragma-linux-amd64.tar.gz --repo 0xniri/fragma \
   --signer-workflow vam0laa/fragma/.github/workflows/release.yml
 ```
 
@@ -34,7 +34,7 @@ the owner has to set them.
 **Only administrators create, move or delete version tags** (Settings → Rules → Rulesets, or):
 
 ```bash
-gh api -X POST repos/vam0laa/fragma/rulesets --input - <<'JSON'
+gh api -X POST repos/0xniri/fragma/rulesets --input - <<'JSON'
 {
   "name": "version tags",
   "target": "tag",
